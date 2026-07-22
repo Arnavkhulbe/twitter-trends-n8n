@@ -1,2 +1,2 @@
 # twitter-trends-n8n
-An n8n workflow that fetches Twitter trends using TwitterAPI.io and stores them in Airtable.
+twitter trend agent, kinda intersting to know about this, i mean we can find anythin latest whateevr we want 
